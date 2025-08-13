@@ -1,0 +1,118 @@
+{
+  "metadata": {
+    "input_file": "input/B48k_L65_D130.txt",
+    "mode": "fast",
+    "folder_type": "medium",
+    "problem_category": "large_instance",
+    "total_combinations": 4,
+    "threads_used": 12,
+    "execution_time": 1755084303.9258428
+  },
+  "results": [
+    {
+      "combination_name": "fast_aggressive_large_instance",
+      "parameters": {
+        "name": "fast_aggressive",
+        "time_limit": 150,
+        "max_iterations": 500,
+        "pool_size": 3,
+        "max_stagnation": 25,
+        "max_local_search_time": 0.8,
+        "max_iterations_ls": 500,
+        "acceptance_probability": 0.15,
+        "perturbation_weights": {
+          "remove_insert": 0.6,
+          "reorder": 0.25,
+          "shuffle": 0.15
+        }
+      },
+      "score": 17466344,
+      "execution_time": 215.59243297576904,
+      "solution": null
+    },
+    {
+      "combination_name": "fast_balanced_large_instance",
+      "parameters": {
+        "name": "fast_balanced",
+        "time_limit": 180,
+        "max_iterations": 700,
+        "pool_size": 5,
+        "max_stagnation": 35,
+        "max_local_search_time": 1.0,
+        "max_iterations_ls": 700,
+        "acceptance_probability": 0.2,
+        "perturbation_weights": {
+          "remove_insert": 0.5,
+          "reorder": 0.3,
+          "shuffle": 0.2
+        }
+      },
+      "score": 17461912,
+      "execution_time": 246.0669984817505,
+      "solution": null
+    },
+    {
+      "combination_name": "fast_exploration_large_instance",
+      "parameters": {
+        "name": "fast_exploration",
+        "time_limit": 200,
+        "max_iterations": 800,
+        "pool_size": 7,
+        "max_stagnation": 40,
+        "max_local_search_time": 1.2,
+        "max_iterations_ls": 800,
+        "acceptance_probability": 0.25,
+        "perturbation_weights": {
+          "remove_insert": 0.4,
+          "reorder": 0.4,
+          "shuffle": 0.2
+        }
+      },
+      "score": 17466344,
+      "execution_time": 261.09597730636597,
+      "solution": null
+    },
+    {
+      "combination_name": "fast_intensive_large_instance",
+      "parameters": {
+        "name": "fast_intensive",
+        "time_limit": 250,
+        "max_iterations": 1000,
+        "pool_size": 8,
+        "max_stagnation": 50,
+        "max_local_search_time": 1.5,
+        "max_iterations_ls": 1000,
+        "acceptance_probability": 0.3,
+        "perturbation_weights": {
+          "remove_insert": 0.45,
+          "reorder": 0.35,
+          "shuffle": 0.2
+        }
+      },
+      "score": 17517284,
+      "execution_time": 309.16330885887146,
+      "solution": null
+    }
+  ],
+  "summary": {
+    "best_score": 17517284,
+    "best_combination": "fast_intensive_large_instance",
+    "best_parameters": {
+      "name": "fast_intensive",
+      "time_limit": 250,
+      "max_iterations": 1000,
+      "pool_size": 8,
+      "max_stagnation": 50,
+      "max_local_search_time": 1.5,
+      "max_iterations_ls": 1000,
+      "acceptance_probability": 0.3,
+      "perturbation_weights": {
+        "remove_insert": 0.45,
+        "reorder": 0.35,
+        "shuffle": 0.2
+      }
+    },
+    "average_score": 17477971.0,
+    "score_std": 26291.8092949116
+  }
+}

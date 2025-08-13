@@ -1,0 +1,162 @@
+{
+  "enhanced_features": {
+    "adaptive_parameter_ranges": true,
+    "problem_size_adaptive": true,
+    "multi_phase_strategy": true,
+    "dynamic_parameter_adjustment": true,
+    "enhanced_perturbation_strategies": true
+  },
+  "problem_size_adaptive": {
+    "small_instance": {
+      "condition": "books < 1000 and libraries < 100",
+      "time_multiplier": 0.5,
+      "pool_size_adjustment": 0.8,
+      "stagnation_factor": 0.7,
+      "iteration_boost": 1.3
+    },
+    "medium_instance": {
+      "condition": "books < 10000 and libraries < 1000",
+      "time_multiplier": 0.7,
+      "pool_size_adjustment": 1.0,
+      "stagnation_factor": 0.8,
+      "iteration_boost": 1.0
+    },
+    "large_instance": {
+      "condition": "books >= 10000 or libraries >= 1000",
+      "time_multiplier": 0.8,
+      "pool_size_adjustment": 1.2,
+      "stagnation_factor": 0.9,
+      "iteration_boost": 0.9
+    }
+  },
+  "multi_phase_strategy": {
+    "enabled": true,
+    "phase_duration_ratio": [0.4, 0.35, 0.25],
+    "phase_transition_threshold": 0.1,
+    "adaptive_phase_switching": true
+  },
+  "dynamic_parameter_adjustment": {
+    "enabled": true,
+    "adjustment_frequency": 100,
+    "performance_window": 50,
+    "improvement_threshold": 0.01,
+    "parameter_sensitivity": {
+      "pool_size": 2,
+      "stagnation_count": 5,
+      "acceptance_probability": 0.05
+    }
+  },
+  "ils_parameters": [
+    {
+      "name": "balanced_config",
+      "time_limit": 300,
+      "max_iterations": 1000,
+      "pool_size": 5,
+      "max_stagnation": 50,
+      "max_local_search_time": 1.0,
+      "max_iterations_ls": 1000,
+      "acceptance_probability": 0.2,
+      "perturbation_weights": {
+        "remove_insert": 0.4,
+        "reorder": 0.4,
+        "shuffle": 0.2
+      }
+    },
+    {
+      "name": "aggressive_config",
+      "time_limit": 250,
+      "max_iterations": 800,
+      "pool_size": 3,
+      "max_stagnation": 30,
+      "max_local_search_time": 0.8,
+      "max_iterations_ls": 800,
+      "acceptance_probability": 0.15,
+      "perturbation_weights": {
+        "remove_insert": 0.5,
+        "reorder": 0.3,
+        "shuffle": 0.2
+      }
+    },
+    {
+      "name": "conservative_config",
+      "time_limit": 400,
+      "max_iterations": 1200,
+      "pool_size": 8,
+      "max_stagnation": 70,
+      "max_local_search_time": 1.5,
+      "max_iterations_ls": 1200,
+      "acceptance_probability": 0.25,
+      "perturbation_weights": {
+        "remove_insert": 0.3,
+        "reorder": 0.4,
+        "shuffle": 0.3
+      }
+    },
+    {
+      "name": "exploration_config",
+      "time_limit": 350,
+      "max_iterations": 1000,
+      "pool_size": 6,
+      "max_stagnation": 45,
+      "max_local_search_time": 1.2,
+      "max_iterations_ls": 1000,
+      "acceptance_probability": 0.3,
+      "perturbation_weights": {
+        "remove_insert": 0.25,
+        "reorder": 0.45,
+        "shuffle": 0.3
+      }
+    },
+    {
+      "name": "intensive_config",
+      "time_limit": 500,
+      "max_iterations": 1500,
+      "pool_size": 10,
+      "max_stagnation": 80,
+      "max_local_search_time": 2.0,
+      "max_iterations_ls": 1500,
+      "acceptance_probability": 0.35,
+      "perturbation_weights": {
+        "remove_insert": 0.35,
+        "reorder": 0.35,
+        "shuffle": 0.3
+      }
+    },
+    {
+      "name": "hybrid_config",
+      "time_limit": 280,
+      "max_iterations": 900,
+      "pool_size": 7,
+      "max_stagnation": 55,
+      "max_local_search_time": 1.1,
+      "max_iterations_ls": 900,
+      "acceptance_probability": 0.22,
+      "perturbation_weights": {
+        "remove_insert": 0.4,
+        "reorder": 0.35,
+        "shuffle": 0.25
+      }
+    }
+  ],
+  "perturbation_strategies": [
+    "remove_insert",
+    "reorder", 
+    "shuffle",
+    "hybrid_adaptive",
+    "adaptive_weights",
+    "stagnation_based"
+  ],
+  "parallel_execution": {
+    "enabled": true,
+    "min_threads": 8,
+    "max_threads": 64,
+    "thread_scaling": 4
+  },
+  "enhanced_mode_settings": {
+    "enabled": true,
+    "max_combinations": 264,
+    "execution_time_reduction": 0.8,
+    "priority_strategies": ["remove_insert", "reorder", "hybrid_adaptive"],
+    "comprehensive_parameter_testing": true
+  }
+}
